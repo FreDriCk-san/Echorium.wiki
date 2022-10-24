@@ -5,7 +5,7 @@ Welcome to the Echorium wiki!
 Спустя какое то время на главном экране меню будет список файлов, которые нашла программа(Путь где находится файл, название файла и строка с искомым значением).
 В программе имеется три состояния поиска:
 1) Когда поиск завершился успешно (зелёная галка)
-https://4.downloader.disk.yandex.ru/preview/54a09466c87646e025d7364ff42e070a7511373b766a665d0063cbc2e11f7a0c/inf/bGfS--egf9WnwT9T8DQp5sqTQlgPnPanzPoDaAz7my8rNo27qLfhS9cFLxQ9j49dLEUyEAwrz2Pb67PMtR4iTQ%3D%3D?uid=1069605498&filename=%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D1%8F%D1%8F%20%D1%84%D0%BE%D1%80%D0%BC%D0%B0.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=1069605498&tknv=v2&size=1864x939
+https://cs8.pikabu.ru/post_img/2016/04/26/10/og_og_146169357425958100.jpg
 2) Когда программа не нашла искомое значение(красный крест)
 
 3) Если поле ввода искомого значение пусто (серая стрелка с крестом)
